@@ -1,12 +1,16 @@
 ---
 interface Props {
-  kind: "database" | "network" | "terminal" | "code" | "infrastructure" | "finance";
+  kind:
+    "database" | "network" | "terminal" | "code" | "infrastructure" | "finance" | "vulnerability";
 }
 const { kind } = Astro.props;
 ---
 
 <div
-  class:list={["project-visual", kind === "infrastructure" ? "network" : kind]}
+  class:list={[
+    "project-visual",
+    ["infrastructure", "vulnerability"].includes(kind) ? "network" : kind,
+  ]}
   aria-hidden="true"
 >
   {kind === "database" && (
@@ -53,6 +57,22 @@ const { kind } = Astro.props;
         <small>Ubuntu + Nginx</small>
       </span>
       <span class="network-caption">CONFIGURE → RENDER → SERVE</span>
+    </div>
+  )}
+  {kind === "vulnerability" && (
+    <div class="network-sketch">
+      <span class="node">
+        CVE ID
+        <br />
+        <small>Python validation</small>
+      </span>
+      <span class="connector">→</span>
+      <span class="node orange">
+        NVD
+        <br />
+        <small>vulnerability data</small>
+      </span>
+      <span class="network-caption">VALIDATE → RETRIEVE → STRUCTURE</span>
     </div>
   )}
   {kind === "terminal" && (

@@ -47,7 +47,7 @@ Open `http://localhost:8787` using exactly `localhost`, as the API enforces the 
 The `local` environment uses public Turnstile test keys and dry-run mode. Siteverify requires internet access; **Resend is never called locally**. No production secrets are needed. Wrangler's warning that production `secrets` are not inherited by `local` is expected; local uses its own public test configuration.
 
 ```sh
-npm run build           # Generate 13 static pages
+npm run build           # Generate 14 static pages
 npm run check:site      # Check built routes, links, anchors, metadata, and asset boundaries
 npm run test:local      # With dev running: HTTP/API checks; deliberately reaches rate limit
 npm run check:deploy    # Build + Wrangler packaging dry-run; does not deploy
@@ -77,7 +77,7 @@ repository's `.prettierrc.json`. Editors with Prettier integration can use this
 same configuration. The commands target Astro templates; generated output,
 dependencies, and local secret files are excluded.
 
-`/`, `/about`, `/projects`, `/resume`, and `/contact` are preserved. Astro uses file-format output (`about.html`, etc.); Workers provides clean-path handling and redirects old `.html` URLs. Five project detail pages live under `/projects/<slug>`. `404.html` supplies the missing-page view.
+`/`, `/about`, `/projects`, `/resume`, and `/contact` are preserved. Astro uses file-format output (`about.html`, etc.); Workers provides clean-path handling and redirects old `.html` URLs. Eight project detail pages live under `/projects/<slug>`, including `/projects/fragium`. `404.html` supplies the missing-page view.
 
 The theme uses the system preference unless the visitor chooses a mode. The preference persists when storage is available; blocked storage does not break the toggle. An early head script applies the theme before rendering, and navigation works without JavaScript. Styles include visible focus, a skip link, reduced motion, wrapping mobile navigation, and print styling.
 
