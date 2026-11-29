@@ -11,11 +11,17 @@ order: 1
 visual: code
 image:
   src: /images/projects/leakline.png
-  alt: Leakline desktop interface showing scanner dependencies, scan controls, and two medium-severity findings.
+  alt: Leakline scan results showing eight potential secrets, nine files checked, zero scan warnings or errors, and an AWS access key finding with review guidance.
 ---
 ## A working desktop prototype
 
 Leakline brings local file scanning into a desktop application. The core scanning workflow is functional; the interface and tool still need refinement.
+
+## Updated results interface
+
+The updated interface brings the scan summary, potential findings, file coverage, and scan warnings into one view. The screenshot shows eight potential secrets across nine checked files, with a selected finding's rule, location, scanner, and recommended action in a detail panel. Matched values and source lines are not displayed in that panel.
+
+These counts describe the pictured scan, not a benchmark of detection accuracy. Findings still need review.
 
 ## How it fits together
 
@@ -29,7 +35,7 @@ I developed the working model using Antigravity’s agentic software development
 
 ## Current focus
 
-- Improve the GUI and make results easier to navigate.
+- Continue refining the redesigned GUI and results navigation.
 - Refine the scanning behavior and overall workflow.
 - Continue testing and evaluating the tool as it develops.
 
