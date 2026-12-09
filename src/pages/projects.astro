@@ -18,7 +18,7 @@ const projects = (await getCollection("projects")).sort((a, b) => a.data.order -
   <section class="wrap section compact-top" aria-label="Project collection">
     <div class="collection-heading mono">
       <span>PROJECT NOTES / {String(projects.length).padStart(2, "0")} ENTRIES</span>
-      <span>SOFTWARE · CLOUD · AUTOMATION</span>
+      <span>SOFTWARE · SECURITY TOOLING · AUTOMATION</span>
     </div>
     <div class="project-grid">
       {projects.map((project) => (

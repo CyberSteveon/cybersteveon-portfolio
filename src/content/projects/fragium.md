@@ -6,7 +6,7 @@ technologies: [Python, Requests, Pydantic, NVD API]
 status: Active Development
 category: Software / security research
 repository: https://github.com/CyberSteveon/Fragium
-featured: false
+featured: true
 order: 0
 visual: vulnerability
 image:

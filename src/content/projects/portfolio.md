@@ -1,5 +1,5 @@
 ---
-title: Forge Terminal
+title: Personal Portfolio
 slug: portfolio
 description: "This portfolio: an Astro frontend backed by a Cloudflare Worker, with a validated, spam-protected contact API."
 technologies: [Astro, JavaScript, Cloudflare Workers, Resend]
@@ -34,8 +34,8 @@ The contact endpoint validates the request, checks Cloudflare Turnstile, applies
 
 The project includes focused tests for validation, API failures, spam protections, frontend submission behavior, and theme storage failures. The original production contact integration was tested with an approved message received in Zoho.
 
-The Astro redesign is a separate migration, verified locally before production approval. Building the site has reinforced semantic HTML, maintainable CSS, API design, and the distinction between accepting an email request and confirming delivery.
+Building the site has reinforced semantic HTML, maintainable CSS, API design, and the distinction between accepting an email request and confirming delivery.
 
 ## Next steps
 
-Continue developing case studies and improving accessibility as the project grows. The live link may show the prior design until the migration is approved and deployed.
+Continue developing case studies and improving accessibility as the project grows. The latest local changes are reviewed and tested before deployment.

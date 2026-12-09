@@ -1,4 +1,4 @@
-# Steven Wager — Forge Terminal
+# Steven Wager — Personal Portfolio
 
 An engineering portfolio built with Astro, Markdown, CSS, and small native JavaScript modules. Software development, cloud infrastructure, and automation are presented through actual projects, enterprise IT experience, and clearly labeled learning goals.
 
@@ -146,4 +146,4 @@ After enabling it, check both `http://cybersteveon.dev/` and `http://cybersteveo
 
 After an approved deployment, verify the live sitemap and robots response, including any Cloudflare-managed additions. In Google Search Console, verify a property for the site, submit `https://cybersteveon.dev/sitemap.xml`, and inspect the homepage and key projects. Search Console requires owner access; sitemap publication does not guarantee indexing or rankings.
 
-Recommended public GitHub profile fields: name `Steven Wager`, website `https://cybersteveon.dev`, and bio `Enterprise IT professional and software engineering student building projects in software, cloud infrastructure, and automation.` The current CLI login cannot edit these fields without additional account scope; set them manually under GitHub profile settings.
+Recommended public GitHub profile fields: name `Steven Wager`, website `https://cybersteveon.dev`, and bio `Enterprise IT professional and software engineering student building security tools, practical automation, and web applications.` The current CLI login cannot edit these fields without additional account scope; set them manually under GitHub profile settings.

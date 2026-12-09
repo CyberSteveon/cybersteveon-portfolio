@@ -18,12 +18,14 @@ const files = await walk("dist");
 const pages = files.filter((file) => file.endsWith(".html"));
 assert.equal(
   pages.length,
-  14,
-  "Five original pages, eight case studies, and 404",
+  13,
+  "Five original pages, seven case studies, and 404",
 );
 for (const name of ["index", "about", "projects", "resume", "contact", "404"])
   assert.ok(files.includes(`dist/${name}.html`));
 assert.ok(files.includes("dist/projects/fragium.html"), "Fragium case study must be built");
+assert.ok(!files.includes("dist/projects/forge-terminal-themes.html"), "Private theme must not have a public case study");
+assert.ok(!files.includes("dist/projects/python-practice.html"), "Practice project must not be published");
 for (const file of files) {
   assert.ok(
     !/(?:^|\/)(?:\.[^/]+|worker|node_modules|src|tests)(?:\/|$)/.test(file),

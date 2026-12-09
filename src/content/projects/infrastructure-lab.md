@@ -5,7 +5,7 @@ description: "A local Ansible lab using Docker, Nginx, and Jinja2 to practice re
 technologies: [Ansible, Docker, Nginx, Jinja2, Linux]
 status: Active Development
 category: Infrastructure / automation
-featured: true
+featured: false
 order: 2
 visual: infrastructure
 ---
