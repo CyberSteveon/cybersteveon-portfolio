@@ -27,7 +27,7 @@ These counts describe the pictured scan, not a benchmark of detection accuracy. 
 
 The React interface connects to a Rust backend through Tauri commands. Users can select a directory, start or cancel a scan, follow progress, and review findings. The backend separates target validation, file discovery, native rules, scan management, and adapters for Gitleaks and Semgrep.
 
-The native scanner provides pattern matching within the application. Gitleaks and Semgrep integrations use external tools; they are separate from the native engine.
+The native scanner provides pattern matching within the application. Gitleaks and Semgrep adapters are separate from that engine and were disabled in the reviewed build; the demonstrated scan used native rules only.
 
 ## Building with agents
 
